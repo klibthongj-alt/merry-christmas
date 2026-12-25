@@ -93,13 +93,13 @@ button:hover, .btn:hover, a.button:hover {
 <div class="topbar"><span>★ OUR LITTLE CORNER OF THE INTERNET</span><button onclick="document.getElementById('lights').classList.toggle('off')">LIGHTS: ON / OFF</button></div>
 <header class="hero">
  <span class="hero-deco d1" data-parallax="0.18">🎄</span><span class="hero-deco d2" data-parallax="-0.12">✦</span><span class="hero-deco d3" data-parallax="0.22">🎁</span>
- <div class="hero-inner"><span class="sticker">EST. IN OUR HEARTS · 2026</span><h1>our little<br><span>christmas</span> ★</h1><p>ไม่ได้มีอะไรยิ่งใหญ่หรอก<br>แค่อยากทำมุมเล็ก ๆ บนอินเทอร์เน็ตไว้ให้เธอ :)</p><div class="scribble">scroll down, bestie ↓</div></div>
+ <div class="hero-inner"><span class="sticker">EST. IN OUR HEARTS · 2026</span><h1>our little<br><span>christmas</span> ★</h1><p>คณิตเข้าใจยาก<br>แต่รักเธอมากเข้าใจแมะ อิอิ :)</p><div class="scribble">scroll down, bestie ↓</div></div>
 </header>
 <div class="marquee"><div>★ MERRY CHRISTMAS ★ อย่าลืมกินข้าวด้วย ★ พักผ่อนเยอะๆ ★ YOU ARE MY FAVOURITE NOTIFICATION ★ MERRY CHRISTMAS ★ อย่าลืมกินข้าวด้วย ★ พักผ่อนเยอะๆ ★ YOU ARE MY FAVOURITE NOTIFICATION ★&nbsp;</div></div>
 
-<section class="wrap reveal" id="counter"><div class="head"><div class="tag">01 / TIME FLIES</div><h2>เราอยู่ด้วยกันมากี่วันแล้วนะ?</h2><p>เวลาผ่านไปไวเนอะ</p></div><div class="panel"><div class="tape"></div><div class="counter"><div class="unit"><b id="days">0</b><span>DAYS</span></div><div class="unit"><b id="hours">00</b><span>HOURS</span></div><div class="unit"><b id="minutes">00</b><span>MINUTES</span></div><div class="unit"><b id="seconds">00</b><span>SECONDS</span></div></div><div class="date-row">วันเริ่มต้นของเรา <input type="date" id="startDate"><button class="btn green" onclick="saveDate()">save date</button></div><p class="muted" style="text-align:center;margin:12px 0 0">เริ่มนับจากวันที่ 8 สิงหาคม 2569 ♡ (เปลี่ยนวันได้ถ้าต้องการ)</p></div></section>
+<section class="wrap reveal" id="counter"><div class="head"><div class="tag">01 / TIME FLIES</div><h2>เราอยู่ด้วยกันมากี่วันแล้วนะ?</h2><p>เวลาผ่านไปไวเนอะ</p></div><div class="panel"><div class="tape"></div><div class="counter"><div class="unit"><b id="days">0</b><span>DAYS</span></div><div class="unit"><b id="hours">00</b><span>HOURS</span></div><div class="unit"><b id="minutes">00</b><span>MINUTES</span></div><div class="unit"><b id="seconds">00</b><span>SECONDS</span></div></div><div class="date-row">วันเริ่มต้นของเรา <input type="date" id="startDate"><button class="btn green" onclick="saveDate()">save date</button></div><p class="muted" style="text-align:center;margin:12px 0 0">เริ่มนับจากวันที่ 8 สิงหาคม 2569 ♡</p></div></section>
 
-<section class="wrap reveal" id="music"><div class="head"><div class="tag">02 / SOUNDTRACK</div><h2>เพลงประจำเทศกาลของเรา</h2><p>เพลงกระดิ่งคริสต์มาสที่เล่นได้ในเว็บเลย ไม่ต้องเปิดแอปอื่น ♫</p></div><div class="panel music-card"><div class="vinyl" id="vinyl"></div><div><div class="tag">A LITTLE CHRISTMAS LOOP · ORIGINAL</div><h3 style="font:500 23px Mali;margin:6px 0">A Little Christmas Tune</h3><div class="muted">เสียงดนตรีคริสต์มาสทำขึ้นในเว็บนี้โดยเฉพาะ</div><div class="eq" id="eq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="music-actions"><button class="btn" id="musicToggle" onclick="toggleJingle()">♫ เล่นเพลงของเรา</button></div><div class="muted" style="margin-top:9px">กดเล่นเพื่อเปิดเสียง · กดอีกครั้งเพื่อหยุด</div></div></div></section>
+<section class="wrap reveal" id="music"><div class="head"><div class="tag">02 / SOUNDTRACK</div><h2>เพลงประกอบชั้นตั้งใจเลือกเอง</h2><p>♫</p></div><div class="panel music-card"><div class="vinyl" id="vinyl"></div><div><div class="tag">OUR CHRISTMAS SOUNDTRACK</div><h3 style="font:500 23px Mali;margin:6px 0">ของขวัญปีนี้ (My Present)</h3><div class="muted">เพลงจาก YouTube · พัด Vorapat x MUKU</div><div class="eq" id="eq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="music-actions"><button class="btn" id="musicToggle" onclick="toggleJingle()">♫ เล่นเพลงของเรา</button></div><div class="muted" style="margin-top:9px">เพลง: ของขวัญปีนี้ (My Present) · พัด Vorapat x MUKU</div><div id="youtubePlayer" style="width:200px;height:200px;max-width:100%;margin-top:12px;border:1px solid var(--line);border-radius:5px;overflow:hidden"></div><div class="muted" style="margin-top:9px">กดเล่นเพื่อเปิดเพลง · กดอีกครั้งเพื่อหยุด</div></div></div></section>
 
 <section class="wrap reveal" id="photos"><div class="head"><div class="tag">03 / PHOTO DUMP</div><h2>หลักฐานว่าเราเคยออกไปใช้ชีวิต</h2><p>กด “+ add photo” ใต้กรอบแต่ละรูป แล้วเลือกรูปจากมือถือหรือคอมได้เลย 📸</p></div><div class="photo-grid">
 <div class="polaroid"><div class="photo" id="photo0"><img src="755687_0.jpg" alt="รูปคู่ที่ชั้นรักที่สุด" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'📷'}))"></div><p>รูปคู่ที่ชั้นรักที่สุด</p><label class="upload">+ add photo <input type="file" accept="image/*" onchange="loadPhoto(event,0)"></label></div>
@@ -121,7 +121,7 @@ button:hover, .btn:hover, a.button:hover {
 
 <section class="wrap reveal" id="game"><div class="head"><div class="tag">05 / SANTA'S SIDE QUEST</div><h2>จับของขวัญให้ทันดิ!</h2><p>มีเวลา 20 วิ เก็บของดี ระวังระเบิดด้วยนะ</p></div><div class="panel gamebox"><div class="game-stats"><span>SCORE: <b id="score">0</b></span><span>TIME: <b id="time">20</b>s</span><span>BEST: <b id="best">0</b></span></div><div class="arena" id="arena"><div class="muted" style="padding-top:110px">กด start แล้วจิ้มของที่ตกลงมา!</div></div><button class="btn" id="startGame" onclick="startGame()">START GAME ▶</button><div class="gameover" id="gameover"></div><div class="muted">🎁 +10 🍪 +15 ❤️ +20 💣 -15</div></div></section>
 
-<section class="wrap reveal"><div class="head"><div class="tag">06 / IMPORTANT QUESTION</div><h2>ถามจริง ตอบดี ๆ นะ</h2><p>เธอคิดว่าเราน่ารักมั้ย?</p></div><div class="panel question"><div style="font:40px Mali">🤨</div><div class="runaway"><button class="btn green" onclick="toast('โอเค รู้อยู่แล้วว่าเธอตาถึง 😌')">น่ารักที่สุด</button><button class="btn no-btn" id="noBtn" onmouseover="runAway()" ontouchstart="runAway()" onclick="runAway()">ไม่อะ</button></div><div class="muted">เลือกคำตอบดี ๆ นะ มีคนถือรีโมตอยู่ 👀</div></div></section>
+<section class="wrap reveal"><div class="head"><div class="tag">06 / IMPORTANT QUESTION</div><h2>ตอบมาว่าแฟนเองน่ารักไหม ! </h2><p>เธอคิดว่าเราน่ารักมั้ย?</p></div><div class="panel question"><div style="font:40px Mali">🤨</div><div class="runaway"><button class="btn green" onclick="toast('โอเค รู้อยู่แล้วว่าเธอตาถึง 😌')">น่ารักที่สุด</button><button class="btn no-btn" id="noBtn" onmouseover="runAway()" ontouchstart="runAway()" onclick="runAway()">ไม่อะ</button></div><div class="muted">เลือกคำตอบดี ๆ นะ มีคนถือรีโมตอยู่ 👀</div></div></section>
 
 <section class="wrap reveal" id="coupons"><div class="head"><div class="tag">07 / COUPON BOOK</div><h2>คูปองแลกสิทธิพิเศษ</h2><p>มีจำนวนจำกัด ใช้แล้วใช้เลย ห้ามคืน!</p></div><div class="coupon-grid"><div class="coupon" id="coupon0"><strong>เลี้ยงของอร่อย 🍜</strong><small>อยากกินอะไรเลือกมา 1 มื้อ เค้าเลี้ยงเอง</small><br><button class="btn" style="margin-top:12px" onclick="useCoupon(0)">แลกคูปอง</button></div><div class="coupon" id="coupon1"><strong>หายงอน 💌</strong><small>คูปองง้อ 1 ครั้ง พร้อมง้ออย่างตั้งใจ</small><br><button class="btn" style="margin-top:12px" onclick="useCoupon(1)">แลกคูปอง</button></div><div class="coupon" id="coupon2"><strong>เลี้ยงหนัง 🍿</strong><small>เลือกเรื่อง เลือกรอบ แล้วไปดูกัน</small><br><button class="btn" style="margin-top:12px" onclick="useCoupon(2)">แลกคูปอง</button></div></div></section>
 
@@ -138,9 +138,36 @@ function updateCounter(){let start=new Date(($('startDate').value||storedDate)+'
 updateCounter();setInterval(updateCounter,1000);
 function toast(msg){let t=$('toast');t.textContent=msg;t.classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.classList.remove('show'),2300)}
 function loadPhoto(e,i){let f=e.target.files[0];if(!f)return;let url=URL.createObjectURL(f);$('photo'+i).innerHTML='<img alt="รูปความทรงจำ" src="'+url+'">'}
-let audioCtx=null,oscillators=[],jingleOn=false;
-function toggleJingle(){if(jingleOn){oscillators.forEach(o=>{try{o.stop()}catch(e){}});oscillators=[];jingleOn=false;$('vinyl').classList.remove('playing');$('eq').classList.remove('on');$('musicToggle').textContent='♫ เล่นเพลงของเรา';toast('พักเพลงไว้ก่อนนะ ♡');return}
-audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();let notes=[659,659,659,659,659,659,659,784,523,587,659,698,698,698,698,698,659,659,659,659,587,587,659,587,784];let i=0;function play(){if(!jingleOn)return;let osc=audioCtx.createOscillator(),gain=audioCtx.createGain();osc.type='sine';osc.frequency.value=notes[i%notes.length];gain.gain.setValueAtTime(.0001,audioCtx.currentTime);gain.gain.exponentialRampToValueAtTime(.07,audioCtx.currentTime+.02);gain.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.22);osc.connect(gain);gain.connect(audioCtx.destination);osc.start();osc.stop(audioCtx.currentTime+.24);oscillators.push(osc);i++;window.jingleTimer=setTimeout(play,260)}jingleOn=true;$('vinyl').classList.add('playing');$('eq').classList.add('on');$('musicToggle').textContent='♫ หยุดเพลง';play();toast('เปิดเพลงคริสต์มาสของเราแล้ว ♫')}
+let youtubePlayer=null, jingleOn=false, youtubeReady=false;
+function updateMusicUI(on){
+  jingleOn=on;
+  $('vinyl').classList.toggle('playing',on);
+  $('eq').classList.toggle('on',on);
+  $('musicToggle').textContent=on?'♫ หยุดเพลง':'♫ เล่นเพลงของเรา';
+}
+function onYouTubeIframeAPIReady(){
+  youtubePlayer=new YT.Player('youtubePlayer',{
+    width:'200',height:'200',videoId:'yNue9Tdm_2I',
+    playerVars:{playsinline:1,controls:1,rel:0},
+    events:{
+      onReady:function(){youtubeReady=true;},
+      onStateChange:function(event){
+        if(event.data===YT.PlayerState.PLAYING) updateMusicUI(true);
+        else if(event.data===YT.PlayerState.PAUSED||event.data===YT.PlayerState.ENDED) updateMusicUI(false);
+      }
+    }
+  });
+}
+(function loadYouTubeAPI(){
+  let tag=document.createElement('script');
+  tag.src='https://www.youtube.com/iframe_api';
+  document.head.appendChild(tag);
+})();
+function toggleJingle(){
+  if(!youtubeReady||!youtubePlayer){toast('กำลังโหลดเพลง รอสักครู่นะ ♡');return;}
+  if(jingleOn){youtubePlayer.pauseVideo();updateMusicUI(false);toast('พักเพลงไว้ก่อนนะ ♡');}
+  else{youtubePlayer.playVideo();toast('เปิดเพลงของเราแล้ว ♫');}
+}
 let score=0,timeLeft=20,gameTimer=null,spawnTimer=null,playing=false;
 $('best').textContent=localStorage.getItem('santaBest')||0;
 function startGame(){if(playing)return;playing=true;score=0;timeLeft=20;$('score').textContent=score;$('time').textContent=timeLeft;$('gameover').textContent='';$('arena').innerHTML='';$('startGame').disabled=true;$('startGame').textContent='PLAYING...';spawnItem();spawnTimer=setInterval(spawnItem,620);gameTimer=setInterval(()=>{timeLeft--;$('time').textContent=timeLeft;if(timeLeft<=0)endGame()},1000)}
