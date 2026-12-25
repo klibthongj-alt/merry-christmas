@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>our little christmas ★</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Kanit:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Mali:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Mali:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d2117;--bg2:#132c20;--red:#7b1818;--red2:#991b1b;--cream:#fdf6ec;--sage:#a9b99d;--line:#3c5545;--lime:#c9d59b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:Kanit,sans-serif;font-weight:300;overflow-x:hidden}button,input{font:inherit}button{cursor:pointer}
+.lights{height:43px;position:relative;display:flex;justify-content:space-around;align-items:flex-start;padding:0 5%;border-bottom:1px dashed #8b7b51;background:#0a1a12;z-index:5}.lights:before{content:"";position:absolute;left:0;right:0;top:0;border-top:2px solid #69734b}.bulb{width:11px;height:16px;border-radius:50% 50% 45% 45%;background:#bd4436;box-shadow:0 0 10px currentColor;color:#bd4436;animation:blink 1.6s infinite alternate}.bulb:nth-child(3n){background:#d9c27a;color:#d9c27a;animation-delay:.5s}.bulb:nth-child(4n){background:#759b69;color:#759b69;animation-delay:1s}.lights.off .bulb{opacity:.25;box-shadow:none;animation:none}@keyframes blink{to{opacity:.35;filter:brightness(.7)}}
+.topbar{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:auto;padding:14px 22px;font:11px 'Space Mono';color:#b7c5b0}.topbar button{background:none;border:1px solid var(--line);color:var(--cream);padding:6px 10px;border-radius:4px;font:10px 'Space Mono'}
+.hero{min-height:74vh;display:grid;place-items:center;text-align:center;padding:65px 20px 75px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#1a3b29 0%,var(--bg) 65%)}.hero:after{content:"";position:absolute;inset:15px;border:1px dashed #526b51;pointer-events:none;opacity:.55}.hero-inner{position:relative;z-index:1;max-width:720px}.sticker{display:inline-block;background:var(--red);border:2px solid var(--cream);padding:7px 13px;transform:rotate(-5deg);font:11px 'Space Mono';box-shadow:4px 4px 0 #050e09}.hero h1{font:600 clamp(45px,9vw,92px)/.98 Mali,cursive;margin:28px 0 15px;text-shadow:4px 4px 0 #5a1515;letter-spacing:-3px}.hero h1 span{color:#d7a6a0}.hero p{font-size:15px;color:#d9dfd1;line-height:1.9}.scribble{font:12px 'Space Mono';color:#c9d59b;transform:rotate(3deg);display:inline-block;margin-top:18px}.hero-deco{position:absolute;font-size:45px;opacity:.8;filter:drop-shadow(2px 4px 0 #07150d)}.d1{left:9%;top:25%;transform:rotate(-14deg)}.d2{right:10%;top:32%;transform:rotate(12deg)}.d3{right:16%;bottom:12%;font-size:28px}
+.marquee{background:var(--red);color:var(--cream);padding:9px 0;overflow:hidden;border-top:1px solid #b05a4d;border-bottom:1px solid #b05a4d;font:11px 'Space Mono';white-space:nowrap}.marquee div{display:inline-block;animation:marquee 28s linear infinite}@keyframes marquee{to{transform:translateX(-50%)}}
+.wrap{max-width:1000px;margin:auto;padding:75px 22px}.head{text-align:center;margin-bottom:27px}.tag{font:10px 'Space Mono';letter-spacing:2px;color:#c7b57c}.head h2{font:500 clamp(29px,5vw,43px) Mali,cursive;margin:8px 0;color:var(--cream)}.head p{font-size:13px;color:#b8c7b8;margin:0}.panel{background:var(--bg2);border:1px solid var(--line);border-radius:5px;padding:25px;box-shadow:5px 5px 0 #07150d;position:relative}.tape{position:absolute;width:70px;height:19px;background:#b9a36d99;top:-9px;left:calc(50% - 35px);transform:rotate(-3deg)}
+.btn{background:var(--red);color:var(--cream);border:1px solid #bd7770;border-radius:4px;padding:10px 17px;font:12px 'Space Mono';box-shadow:3px 3px 0 #07150d;transition:.15s}.btn:hover{transform:translate(-1px,-2px);box-shadow:5px 5px 0 #07150d}.btn.green{background:#244a32;border-color:#759477}.btn.ghost{background:transparent;border-color:var(--line);box-shadow:none}
+.counter{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.unit{background:#0d2117;border:1px dashed #60765b;text-align:center;padding:16px 6px;border-radius:4px}.unit b{display:block;font:700 clamp(24px,5vw,40px) 'Space Mono';color:#e3c58a}.unit span{font-size:11px;color:#c5d0c1}.date-row{display:flex;justify-content:center;gap:9px;align-items:center;flex-wrap:wrap;margin-top:18px;font-size:12px;color:#b8c7b8}.date-row input{background:#0d2117;color:var(--cream);border:1px solid var(--line);padding:7px;border-radius:3px}
+.music-card{display:grid;grid-template-columns:130px 1fr;gap:22px;align-items:center}.vinyl{width:120px;height:120px;border-radius:50%;background:repeating-radial-gradient(circle,#101010 0 3px,#292929 4px 5px);display:grid;place-items:center;border:5px solid #333;box-shadow:0 0 0 3px #7b1818}.vinyl:after{content:"★";width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#8b2424;color:#fdf6ec}.vinyl.playing{animation:spin 4s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.eq{display:flex;gap:4px;height:20px;align-items:end;margin:12px 0}.eq i{width:4px;background:#d3b46f;height:5px}.eq.on i{animation:eq .5s infinite alternate}.eq i:nth-child(2n){animation-delay:.2s}.eq i:nth-child(3n){animation-delay:.35s}@keyframes eq{to{height:19px}}.muted{color:#b6c4b6;font-size:12px}.music-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}
+.photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.polaroid{background:#fdf6ec;color:#18271d;padding:9px 9px 15px;transform:rotate(-2deg);box-shadow:4px 5px 0 #06120b;position:relative}.polaroid:nth-child(2){transform:rotate(2deg);margin-top:14px}.polaroid:nth-child(3){transform:rotate(-1deg);margin-top:-5px}.photo{aspect-ratio:1/1;background:linear-gradient(140deg,#254a32,#7b1818);display:grid;place-items:center;font-size:35px;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover}.polaroid p{text-align:center;font:12px Mali;margin:9px 0 0}.upload{display:block;margin:8px auto 0;font:10px 'Space Mono';color:#274332;text-align:center}.upload input{max-width:150px;font-size:10px}
+.letter-wrap{text-align:center}.envelope{font-size:78px;display:block;cursor:pointer;filter:drop-shadow(4px 5px 0 #06120b);transition:.2s}.envelope:hover{transform:rotate(-6deg) scale(1.06)}.letter{max-width:650px;margin:20px auto 0;background:#fdf6ec;color:#1a2a20;padding:25px 28px;text-align:left;display:none;transform:rotate(-.5deg);box-shadow:5px 5px 0 #06120b}.letter.open{display:block;animation:pop .4s}.letter h3{font:600 22px Mali;margin:0 0 10px;color:#7b1818}.letter p{font-size:14px;line-height:2;white-space:pre-line}.letter .sign{font:12px 'Space Mono';text-align:right}@keyframes pop{from{opacity:0;transform:translateY(15px) rotate(2deg)}to{opacity:1;transform:translateY(0) rotate(-.5deg)}}
+.gamebox{text-align:center}.game-stats{display:flex;justify-content:center;gap:20px;font:12px 'Space Mono';margin:10px}.arena{height:270px;position:relative;overflow:hidden;background:repeating-linear-gradient(0deg,#10271b,#10271b 28px,#142d20 29px);border:1px dashed #637c60;border-radius:4px;margin:14px 0}.fall{position:absolute;top:-45px;font-size:30px;background:none;border:0;animation:drop linear forwards;filter:drop-shadow(2px 3px 0 #06120b)}@keyframes drop{to{transform:translateY(330px) rotate(25deg)}}.gameover{font-size:13px;color:#e2c68d;min-height:25px}
+.question{text-align:center}.runaway{position:relative;display:flex;justify-content:center;gap:12px;min-height:85px;align-items:center;margin-top:15px}.no-btn{position:relative}.coupon-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.coupon{background:#fdf6ec;color:#132c20;padding:18px 12px;border:2px dashed #7b1818;transform:rotate(-1deg);text-align:center;min-height:150px}.coupon:nth-child(2){transform:rotate(1deg)}.coupon strong{font:600 18px Mali;color:#7b1818;display:block}.coupon small{font-size:11px}.coupon.used{opacity:.65;filter:grayscale(.8)}.coupon.used:after{content:"USED ✓";display:block;color:#7b1818;font:700 14px 'Space Mono';margin-top:10px;transform:rotate(-9deg)}
+.love-actions{display:flex;gap:9px;justify-content:center;flex-wrap:wrap}.action-count{font:12px 'Space Mono';color:#d9c58c;margin-top:15px}.toast{position:fixed;left:50%;bottom:25px;transform:translate(-50%,30px);background:#fdf6ec;color:#132c20;padding:11px 18px;border-radius:4px;box-shadow:4px 4px #07150d;z-index:20;opacity:0;transition:.25s;pointer-events:none;font-size:13px}.toast.show{opacity:1;transform:translate(-50%,0)}.confetti{position:fixed;top:-20px;z-index:30;pointer-events:none;animation:confetti 1.8s ease-in forwards}@keyframes confetti{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}.floaty{position:absolute;pointer-events:none;will-change:transform}.footer{text-align:center;padding:42px 15px;background:#08170f;border-top:1px dashed #425b45;color:#bdc9b9}.footer b{font:18px Mali;color:#e6d5ad}.footer small{display:block;font:9px 'Space Mono';margin-top:10px;color:#7f9582}
+@media(max-width:650px){.wrap{padding:55px 16px}.photo-grid{grid-template-columns:repeat(2,1fr)}.polaroid:nth-child(3){grid-column:1/3;width:65%;margin:0 auto}.music-card{grid-template-columns:1fr;text-align:center}.vinyl{margin:auto}.eq{justify-content:center}.music-actions{justify-content:center}.counter{gap:6px}.unit{padding:13px 4px}.coupon-grid{grid-template-columns:1fr}.coupon{min-height:115px}.hero{min-height:70vh}.hero-deco{font-size:32px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+
+<style id="premium-cute-upgrade">
+:root {
+  --cream: #fdf6ec;
+  --muted-cream: #d8cbb9;
+  --forest: #0d2117;
+  --forest-soft: #132c20;
+  --wine: #7b1818;
+  --wine-bright: #991b1b;
+  --gold-soft: #d7b77a;
+}
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Kanit', 'Manrope', sans-serif !important;
+  letter-spacing: .01em;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, .hero-title, .section-title {
+  font-family: 'Mali', 'Kanit', sans-serif !important;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+.hero-title {
+  font-weight: 700 !important;
+  line-height: 1.08 !important;
+  text-shadow: 0 5px 28px rgba(0,0,0,.22);
+}
+p, .caption, .small, small { line-height: 1.75; }
+button, a, input, textarea { font-family: inherit; }
+button, .btn, a.button {
+  transition: transform .22s ease, box-shadow .22s ease, filter .22s ease;
+}
+button:hover, .btn:hover, a.button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+}
+.card, .panel, .photo-card, .coupon, .music-card, .letter-card {
+  border-color: rgba(215,183,122,.22) !important;
+  box-shadow: 0 18px 50px rgba(0,0,0,.20), inset 0 1px rgba(255,255,255,.035);
+  backdrop-filter: blur(12px);
+}
+.eyebrow, .tag, .counter-label, .game-label, .mono, .score {
+  font-family: 'DM Mono', monospace !important;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+::selection { background: rgba(153,27,27,.75); color: var(--cream); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}
+</style>
+
+<style id="final-personal-touches">
+.upload input { display:block; width:100%; max-width:190px; margin:6px auto 0; color:#274332; }
+.upload { cursor:pointer; font-weight:600; }
+#musicToggle { min-width:180px; }
+.letter { border:1px solid #e4d5bc; border-radius:3px; }
+.letter p { font-size:15px; }
+.coupon { border-radius:5px; }
+@media(max-width:650px){ .upload input{max-width:100%;} }
+</style>
+</head>
+<body>
+<div class="lights" id="lights" aria-label="ไฟคริสต์มาส"><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i></div>
+<div class="topbar"><span>★ OUR LITTLE CORNER OF THE INTERNET</span><button onclick="document.getElementById('lights').classList.toggle('off')">LIGHTS: ON / OFF</button></div>
+<header class="hero">
+ <span class="hero-deco d1" data-parallax="0.18">🎄</span><span class="hero-deco d2" data-parallax="-0.12">✦</span><span class="hero-deco d3" data-parallax="0.22">🎁</span>
+ <div class="hero-inner"><span class="sticker">EST. IN OUR HEARTS · 2026</span><h1>our little<br><span>christmas</span> ★</h1><p>ไม่ได้มีอะไรยิ่งใหญ่หรอก<br>แค่อยากทำมุมเล็ก ๆ บนอินเทอร์เน็ตไว้ให้เธอ :)</p><div class="scribble">scroll down, bestie ↓</div></div>
+</header>
+<div class="marquee"><div>★ MERRY CHRISTMAS ★ อย่าลืมกินข้าวด้วย ★ พักผ่อนเยอะๆ ★ YOU ARE MY FAVOURITE NOTIFICATION ★ MERRY CHRISTMAS ★ อย่าลืมกินข้าวด้วย ★ พักผ่อนเยอะๆ ★ YOU ARE MY FAVOURITE NOTIFICATION ★&nbsp;</div></div>
+
+<section class="wrap reveal" id="counter"><div class="head"><div class="tag">01 / TIME FLIES</div><h2>เราอยู่ด้วยกันมากี่วันแล้วนะ?</h2><p>เวลาผ่านไปไวเนอะ</p></div><div class="panel"><div class="tape"></div><div class="counter"><div class="unit"><b id="days">0</b><span>DAYS</span></div><div class="unit"><b id="hours">00</b><span>HOURS</span></div><div class="unit"><b id="minutes">00</b><span>MINUTES</span></div><div class="unit"><b id="seconds">00</b><span>SECONDS</span></div></div><div class="date-row">วันเริ่มต้นของเรา <input type="date" id="startDate"><button class="btn green" onclick="saveDate()">save date</button></div><p class="muted" style="text-align:center;margin:12px 0 0">เริ่มนับจากวันที่ 8 สิงหาคม 2569 ♡ (เปลี่ยนวันได้ถ้าต้องการ)</p></div></section>
+
+<section class="wrap reveal" id="music"><div class="head"><div class="tag">02 / SOUNDTRACK</div><h2>เพลงประจำเทศกาลของเรา</h2><p>เพลงกระดิ่งคริสต์มาสที่เล่นได้ในเว็บเลย ไม่ต้องเปิดแอปอื่น ♫</p></div><div class="panel music-card"><div class="vinyl" id="vinyl"></div><div><div class="tag">A LITTLE CHRISTMAS LOOP · ORIGINAL</div><h3 style="font:500 23px Mali;margin:6px 0">A Little Christmas Tune</h3><div class="muted">เสียงดนตรีคริสต์มาสทำขึ้นในเว็บนี้โดยเฉพาะ</div><div class="eq" id="eq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="music-actions"><button class="btn" id="musicToggle" onclick="toggleJingle()">♫ เล่นเพลงของเรา</button></div><div class="muted" style="margin-top:9px">กดเล่นเพื่อเปิดเสียง · กดอีกครั้งเพื่อหยุด</div></div></div></section>
+
+<section class="wrap reveal" id="photos"><div class="head"><div class="tag">03 / PHOTO DUMP</div><h2>หลักฐานว่าเราเคยออกไปใช้ชีวิต</h2><p>กด “+ add photo” ใต้กรอบแต่ละรูป แล้วเลือกรูปจากมือถือหรือคอมได้เลย 📸</p></div><div class="photo-grid">
+<div class="polaroid"><div class="photo" id="photo0"><img src="755687_0.jpg" alt="รูปคู่ที่ชั้นรักที่สุด" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'📷'}))"></div><p>รูปคู่ที่ชั้นรักที่สุด</p><label class="upload">+ add photo <input type="file" accept="image/*" onchange="loadPhoto(event,0)"></label></div>
+<div class="polaroid"><div class="photo" id="photo1"><img src="755688_0.jpg" alt="ตอนเธอนอนเป็นเวลาสงบที่สุด" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'🧃'}))"></div><p>ตอนเธอนอนเป็นเวลาสงบที่สุด</p><label class="upload">+ add photo <input type="file" accept="image/*" onchange="loadPhoto(event,1)"></label></div>
+<div class="polaroid"><div class="photo" id="photo2"><img src="755689.jpg" alt="เก็บไว้ดูตอนแก่ (ล้อเล่น)" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'🫶'}))"></div><p>เก็บไว้ดูตอนแก่ (ล้อเล่น)</p><label class="upload">+ add photo <input type="file" accept="image/*" onchange="loadPhoto(event,2)"></label></div>
+</div><p class="muted" style="text-align:center;margin:18px auto 0;max-width:620px">วางไฟล์ 755687_0.jpg, 755688_0.jpg และ 755689.jpg ไว้โฟลเดอร์เดียวกับไฟล์ HTML นี้ หรือแตะ + add photo เพื่อเปลี่ยนรูปจากเครื่องได้เลย</p></section>
+
+<section class="wrap reveal" id="letter"><div class="head"><div class="tag">04 / TOP SECRET</div><h2>มีจดหมายมาส่ง 1 ฉบับ</h2><p>เนื้อหายังแก้ได้ อย่าเพิ่งเอาไปฟ้องใคร</p></div><div class="letter-wrap"><span class="envelope" onclick="document.getElementById('letterPaper').classList.toggle('open');this.textContent=this.textContent==='✉️'?'💌':'✉️'">✉️</span><div class="muted">tap the envelope to open</div><article class="letter" id="letterPaper"><h3>merry christmas naa ♡</h3><p>merry christmas naa 🎄
+
+ขอให้เธอมีความสุขในทุกเทศกาลเลยนะ
+ไม่ว่าจะวันธรรมดาหรือวันพิเศษ
+ขอให้มีแต่เรื่องดีๆเข้ามายิ้มเยอะ ๆ
+และมีความสุขในแบบที่เธอชอบเสมอ
+
+เค้าจะคอยเป็นแซนต้าให้เธอเสมอ
+
+ถึงแซนต้าจะไม่มา
+แต่เค้ามาแน่นอน ♡</p><div class="sign">รักตังที่สุด · FROM FAI ♡</div></article></div></section>
+
+<section class="wrap reveal" id="game"><div class="head"><div class="tag">05 / SANTA'S SIDE QUEST</div><h2>จับของขวัญให้ทันดิ!</h2><p>มีเวลา 20 วิ เก็บของดี ระวังระเบิดด้วยนะ</p></div><div class="panel gamebox"><div class="game-stats"><span>SCORE: <b id="score">0</b></span><span>TIME: <b id="time">20</b>s</span><span>BEST: <b id="best">0</b></span></div><div class="arena" id="arena"><div class="muted" style="padding-top:110px">กด start แล้วจิ้มของที่ตกลงมา!</div></div><button class="btn" id="startGame" onclick="startGame()">START GAME ▶</button><div class="gameover" id="gameover"></div><div class="muted">🎁 +10 🍪 +15 ❤️ +20 💣 -15</div></div></section>
+
+<section class="wrap reveal"><div class="head"><div class="tag">06 / IMPORTANT QUESTION</div><h2>ถามจริง ตอบดี ๆ นะ</h2><p>เธอคิดว่าเราน่ารักมั้ย?</p></div><div class="panel question"><div style="font:40px Mali">🤨</div><div class="runaway"><button class="btn green" onclick="toast('โอเค รู้อยู่แล้วว่าเธอตาถึง 😌')">น่ารักที่สุด</button><button class="btn no-btn" id="noBtn" onmouseover="runAway()" ontouchstart="runAway()" onclick="runAway()">ไม่อะ</button></div><div class="muted">เลือกคำตอบดี ๆ นะ มีคนถือรีโมตอยู่ 👀</div></div></section>
+
+<section class="wrap reveal" id="coupons"><div class="head"><div class="tag">07 / COUPON BOOK</div><h2>คูปองแลกสิทธิพิเศษ</h2><p>มีจำนวนจำกัด ใช้แล้วใช้เลย ห้ามคืน!</p></div><div class="coupon-grid"><div class="coupon" id="coupon0"><strong>เลี้ยงของอร่อย 🍜</strong><small>อยากกินอะไรเลือกมา 1 มื้อ เค้าเลี้ยงเอง</small><br><button class="btn" style="margin-top:12px" onclick="useCoupon(0)">แลกคูปอง</button></div><div class="coupon" id="coupon1"><strong>หายงอน 💌</strong><small>คูปองง้อ 1 ครั้ง พร้อมง้ออย่างตั้งใจ</small><br><button class="btn" style="margin-top:12px" onclick="useCoupon(1)">แลกคูปอง</button></div><div class="coupon" id="coupon2"><strong>เลี้ยงหนัง 🍿</strong><small>เลือกเรื่อง เลือกรอบ แล้วไปดูกัน</small><br><button class="btn" style="margin-top:12px" onclick="useCoupon(2)">แลกคูปอง</button></div></div></section>
+
+<section class="wrap reveal"><div class="head"><div class="tag">08 / SEND A SIGNAL</div><h2>เลือกส่งอะไรไปให้หน่อย</h2><p>กดแล้วเราจะนับเก็บไว้เป็นหลักฐาน</p></div><div class="panel" style="text-align:center"><div class="love-actions"><button class="btn" onclick="sendLove('กอดแน่น ๆ ส่งไปแล้ว 🫂')">🫂 ส่งกอด</button><button class="btn" onclick="sendLove('จุ๊บหน้าผากหนึ่งที 😚')">😚 ส่งจุ๊บ</button><button class="btn green" onclick="sendLove('รับทราบ เดี๋ยวเลี้ยงข้าว 🍜')">🍜 ทวงข้าว</button><button class="btn ghost" onclick="sendLove('โอนคืนด้วยนะ 555 💸')">💸 ทวงตังค์</button></div><div class="action-count" id="actionCount">ส่งความคิดถึงไปแล้ว 0 ครั้ง</div></div></section>
+<footer class="footer"><b>made with questionable amounts of love ★</b><small>NO REFUNDS · NO EXCHANGES · JUST US</small></footer>
+<div class="toast" id="toast"></div>
+<script>
+const $=id=>document.getElementById(id);
+const today=new Date().toISOString().slice(0,10);
+const storedDate=localStorage.getItem('ourChristmasStartV2')||'2026-08-08';
+$('startDate').value=storedDate;
+function saveDate(){localStorage.setItem('ourChristmasStartV2',$('startDate').value);updateCounter();toast('บันทึกวันของเราแล้ว ✓')}
+function updateCounter(){let start=new Date(($('startDate').value||storedDate)+'T00:00:00');let diff=Math.max(0,Date.now()-start.getTime());let d=Math.floor(diff/86400000);$('days').textContent=d.toLocaleString('en-US');$('hours').textContent=String(Math.floor(diff/3600000)%24).padStart(2,'0');$('minutes').textContent=String(Math.floor(diff/60000)%60).padStart(2,'0');$('seconds').textContent=String(Math.floor(diff/1000)%60).padStart(2,'0')}
+updateCounter();setInterval(updateCounter,1000);
+function toast(msg){let t=$('toast');t.textContent=msg;t.classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.classList.remove('show'),2300)}
+function loadPhoto(e,i){let f=e.target.files[0];if(!f)return;let url=URL.createObjectURL(f);$('photo'+i).innerHTML='<img alt="รูปความทรงจำ" src="'+url+'">'}
+let audioCtx=null,oscillators=[],jingleOn=false;
+function toggleJingle(){if(jingleOn){oscillators.forEach(o=>{try{o.stop()}catch(e){}});oscillators=[];jingleOn=false;$('vinyl').classList.remove('playing');$('eq').classList.remove('on');$('musicToggle').textContent='♫ เล่นเพลงของเรา';toast('พักเพลงไว้ก่อนนะ ♡');return}
+audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();let notes=[659,659,659,659,659,659,659,784,523,587,659,698,698,698,698,698,659,659,659,659,587,587,659,587,784];let i=0;function play(){if(!jingleOn)return;let osc=audioCtx.createOscillator(),gain=audioCtx.createGain();osc.type='sine';osc.frequency.value=notes[i%notes.length];gain.gain.setValueAtTime(.0001,audioCtx.currentTime);gain.gain.exponentialRampToValueAtTime(.07,audioCtx.currentTime+.02);gain.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.22);osc.connect(gain);gain.connect(audioCtx.destination);osc.start();osc.stop(audioCtx.currentTime+.24);oscillators.push(osc);i++;window.jingleTimer=setTimeout(play,260)}jingleOn=true;$('vinyl').classList.add('playing');$('eq').classList.add('on');$('musicToggle').textContent='♫ หยุดเพลง';play();toast('เปิดเพลงคริสต์มาสของเราแล้ว ♫')}
+let score=0,timeLeft=20,gameTimer=null,spawnTimer=null,playing=false;
+$('best').textContent=localStorage.getItem('santaBest')||0;
+function startGame(){if(playing)return;playing=true;score=0;timeLeft=20;$('score').textContent=score;$('time').textContent=timeLeft;$('gameover').textContent='';$('arena').innerHTML='';$('startGame').disabled=true;$('startGame').textContent='PLAYING...';spawnItem();spawnTimer=setInterval(spawnItem,620);gameTimer=setInterval(()=>{timeLeft--;$('time').textContent=timeLeft;if(timeLeft<=0)endGame()},1000)}
+function spawnItem(){if(!playing)return;let items=[['🎁',10],['🍪',15],['❤️',20],['💣',-15]];let [emoji,points]=items[Math.floor(Math.random()*items.length)];let b=document.createElement('button');b.className='fall';b.textContent=emoji;b.style.left=(Math.random()*86+3)+'%';b.style.animationDuration=(1.7+Math.random()*1.2)+'s';b.onclick=()=>{if(!playing)return;score=Math.max(0,score+points);$('score').textContent=score;b.remove();};$('arena').appendChild(b);setTimeout(()=>b.remove(),3100)}
+function endGame(){playing=false;clearInterval(gameTimer);clearInterval(spawnTimer);$('startGame').disabled=false;$('startGame').textContent='PLAY AGAIN ↻';$('arena').innerHTML='<div style="padding-top:75px;font:26px Mali">GAME OVER ★</div>';let best=Number(localStorage.getItem('santaBest')||0);if(score>best){best=score;localStorage.setItem('santaBest',best)}$('best').textContent=best;let rank=score>=180?'ซานต้าฝึกหัดระดับโปร 🎅':score>=100?'เอลฟ์มือทอง ✨':score>=40?'ผู้ช่วยซานต้าฝึกงาน 🧑‍🎄':'ปีนี้ได้ของขวัญปลอบใจ 🎁';$('gameover').textContent='ได้ '+score+' คะแนน — '+rank}
+function runAway(){let b=$('noBtn'),parent=b.parentElement;let maxX=Math.max(0,parent.clientWidth-b.offsetWidth-8),maxY=35;b.style.position='absolute';b.style.left=Math.random()*maxX+'px';b.style.top=(Math.random()*maxY-12)+'px';}
+function useCoupon(i){let c=$('coupon'+i);if(c.classList.contains('used')){toast('คูปองนี้ใช้ไปแล้วน้า!');return}c.classList.add('used');c.querySelector('button').disabled=true;burst();toast('ใช้คูปองเรียบร้อย! ทวงสิทธิ์ได้เลย 😎')}
+function burst(){let bits=['✦','★','♥','✧','🎄'];for(let i=0;i<28;i++){let e=document.createElement('span');e.className='confetti';e.textContent=bits[Math.floor(Math.random()*bits.length)];e.style.left=Math.random()*100+'vw';e.style.color=['#e2c58b','#bd5148','#92aa7c','#fdf6ec'][i%4];e.style.animationDelay=Math.random()*.5+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),2400)}}
+let actions=0;function sendLove(msg){actions++;$('actionCount').textContent='ส่งความคิดถึงไปแล้ว '+actions+' ครั้ง';toast(msg)}
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+window.addEventListener('scroll',()=>{document.querySelectorAll('[data-parallax]').forEach(el=>{let speed=Number(el.dataset.parallax);el.style.transform=`translateY(${window.scrollY*speed}px)`})},{passive:true});
+</script>
+</body></html>
